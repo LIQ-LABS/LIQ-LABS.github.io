@@ -1,0 +1,20 @@
+:root {
+    --bgcolor: #FFFFFF; /*Background Color*/
+    --sbgcolor: #D1D1D1; /*Secondary Background Color*/
+    --pcolor: #2F80ED; /*Primary Color*/
+    --scolor: #56CCF2; /*Secondary Color*/
+    --ttcolor: #1C3D5A; /*Title Text Color*/
+    --btcolor: #000000; /*Body Text Color*/
+    --ccolor: #F5F7FA; /*Card Color*/
+    --icolor: #F5F7FA; /*Inactive Color*/
+}
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bgcolor);
+    color: var(--btcolor);
+}
